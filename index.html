@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Profil Perusahaan</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#profile">Our Profile</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Message Us</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h1 id="welcome">Hi, Selamat Datang di Website</h1>
+    <p>Ini adalah website latihan pertama</p>
+  </section>
+
+  <div class="banner">
+    <img src="banner.jpeg" alt="Foto Banner" />
+  </div>
+
+  <section id="profile">
+    <h2>Our Profile</h2>
+    <div class="about">
+      <h3>Tentang Perusahaan</h3>
+      <p>
+        Kami adalah perusahaan teknologi yang berfokus pada pengembangan solusi Internet of Things (IoT) untuk mendukung transformasi digital di berbagai sektor. Kami menghadirkan konektivitas cerdas antara perangkat, data, dan manusia guna menciptakan efisiensi, keamanan, dan nilai tambah yang berkelanjutan bagi bisnis dan masyarakat.
+      </p>
+    </div>
+
+    <div class="vision-mission">
+      <h3>Visi</h3>
+      <p>
+        Menjadi pemimpin ekosistem IoT inovatif di Asia yang menghubungkan dunia fisik dan digital untuk masa depan yang lebih cerdas dan berkelanjutan.
+      </p>
+
+      <h3>Misi</h3>
+      <ul>
+        <li>Mengembangkan solusi IoT yang aman, efisien, dan mudah diintegrasikan.</li>
+        <li>Memberdayakan industri dan masyarakat melalui teknologi cerdas berbasis data.</li>
+        <li>Meningkatkan kualitas hidup dengan menghadirkan konektivitas yang relevan dan bermakna.</li>
+        <li>Menjalin kolaborasi strategis untuk mempercepat transformasi digital di berbagai sektor.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="headquarter">
+    <h2>Our Headquarter</h2>
+    <div class="cities">
+      <div class="city">Jakarta</div>
+      <div class="city">Bandung</div>
+      <div class="city">Surabaya</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Message Us</h2>
+    <form id="contactForm">
+      <label>Nama:</label>
+      <input type="text" id="name" required />
+
+      <label>Tanggal Lahir:</label>
+      <input type="date" id="dob" required />
+
+      <label>Jenis Kelamin:</label>
+      <select id="gender" required>
+        <option value="">--Pilih--</option>
+        <option value="Laki-Laki">Laki-Laki</option>
+        <option value="Perempuan">Perempuan</option>
+      </select>
+
+      <label>Pesan:</label>
+      <textarea id="message" required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <div id="output"></div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
